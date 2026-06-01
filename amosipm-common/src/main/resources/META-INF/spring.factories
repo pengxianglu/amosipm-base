@@ -1,0 +1,4 @@
+org.springframework.cloud.bootstrap.BootstrapConfiguration=\
+  com.amosipm.cloud.common.config.XddCloudBootStrapConfiguration
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.amosipm.cloud.common.loadbalancer.XddclouedLoadbalancerConfigruation
